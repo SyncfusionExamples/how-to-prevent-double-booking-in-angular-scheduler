@@ -1,0 +1,25 @@
+<h2>Clinic board</h2>
+
+@if (alertMessage) {
+  <div class="booking-alert" role="alert">
+    <span>{{ alertMessage }}</span>
+    <button type="button" aria-label="Dismiss" (click)="alertMessage = ''">×</button>
+  </div>
+}
+
+<ejs-schedule height="760px" [allowOverlap]="false"
+              startHour="08:00" endHour="18:00"
+              [selectedDate]="selectedDate" [currentView]="currentView"
+              [group]="group" [timeScale]="timeScale" [eventSettings]="eventSettings"
+              (actionBegin)="onActionBegin($event)" (popupOpen)="onPopupOpen($event)">
+  <e-resources>
+    <e-resource field="PractitionerId" title="Practitioner" name="Practitioners"
+                [dataSource]="practitioners" textField="Name" idField="Id" colorField="Color">
+    </e-resource>
+  </e-resources>
+  <e-views>
+    <e-view option="WorkWeek"></e-view>
+    <e-view option="TimelineDay"></e-view>
+    <e-view option="Month"></e-view>
+  </e-views>
+</ejs-schedule>

@@ -1,0 +1,38 @@
+/* Message shown when a booking is refused. */
+.booking-alert {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin: 0 0 12px;
+  padding: 10px 14px;
+  border: 1px solid #f5c2c7;
+  border-radius: 6px;
+  background: #f8d7da;
+  color: #842029;
+}
+
+.booking-alert button {
+  border: 0;
+  background: transparent;
+  color: inherit;
+  font-size: 18px;
+  cursor: pointer;
+}
+
+/* Label inside each buffer region (the template renders inside the Scheduler). */
+:host ::ng-deep .buffer-label {
+  display: block;
+  padding: 0 4px;
+  font-size: 11px;
+  line-height: 1.3;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+/* Wider slots in Timeline views so buffer labels have room. */
+:host ::ng-deep .e-schedule .e-timeline-view .e-date-header-wrap table col,
+:host ::ng-deep .e-schedule .e-timeline-view .e-content-wrap table col {
+  width: 80px;
+}

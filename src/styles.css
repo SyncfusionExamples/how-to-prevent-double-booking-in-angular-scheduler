@@ -1,0 +1,4 @@
+/* Syncfusion Tailwind 3 theme (all components). Use per-component imports in production. */
+@import '../node_modules/@syncfusion/ej2-tailwind3-theme/styles/tailwind3.css';
+
+body { margin: 16px 24px; font-family: system-ui, sans-serif; }
